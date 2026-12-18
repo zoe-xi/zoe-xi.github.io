@@ -16,13 +16,21 @@ Kuszmaul](https://sites.google.com/site/williamkuszmaul) and [Virginia
 Vassilevska Williams](https://people.csail.mit.edu/virgi/).
 
 I'm interested in theoretical computer science broadly, and currently
-am excited about exploring connections between complexity theory and
-cryptography, and thinking about how we might apply ideas from these
-areas to study problems in AI safety.
+am excited about exploring connections between complexity theory,
+cryptography, and AI safety. I have also worked in graph algorithms
+and data structures.
 
 You can reach me at zoexi at mit dot edu.
 <br/><br/>
 ## _Publications_
+
+Ziyi Guan, Yael Tauman Kalai, Ron Rothblum, and Zoe Xi, [Efficient
+Scalable Oversight via Rewinding](https://arxiv.org/abs/2610.40535).  
+To appear in ICLR 2027.
+
+Nathan Sheffield, Ryan Williams, and Zoe Xi, [Aligning Prover
+Incentives by Hiding the Problem Statement](https://eccc.weizmann.ac.il/report/2026/365/).  
+To appear in ITCS 2027.
 
 Nathan Sheffield, Virginia Vassilevska Williams, and Zoe Xi, [The
 Limits of Black-Box Reductions for All-Pairs Triangle
@@ -55,6 +63,9 @@ In ESA 2022.
 **Best Student Paper. Invited as a Highlight Presentation at CPM 2023.**
 <br/><br/>
 ## _Preprints_
+
+Ryan Williams and Zoe Xi, [Short Non-Interactive Proofs for Time-Space
+Computations](https://eccc.weizmann.ac.il/report/2026/378/).
 
 Liyan Chen, Matthew M. Hong, Yael Tauman Kalai, and Zoe Xi, [Towards a
 Doubly Efficient IP = PSPACE](https://arxiv.org/abs/2606.21799).
